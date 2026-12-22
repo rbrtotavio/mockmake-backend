@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MockMake.Domain/MockMake.Domain.csproj" />
+    <Project Path="src/MockMake.Infrastructure/MockMake.Infrastructure.csproj" />
+    <Project Path="src/MockMake.WebApi/MockMake.WebApi.csproj" />
+  </Folder>
+</Solution>

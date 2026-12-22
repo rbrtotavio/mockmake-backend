@@ -1,0 +1,34 @@
+@MockMake.WebApi_HostAddress = http://localhost:5106
+
+### Lista as filiais ativas
+GET {{MockMake.WebApi_HostAddress}}/api/filiais
+Accept: application/json
+
+### Lista os produtos com estoque na filial
+GET {{MockMake.WebApi_HostAddress}}/api/produtos?filialId=1
+Accept: application/json
+
+### Registra um checkout direcionado para o WhatsApp da filial
+POST {{MockMake.WebApi_HostAddress}}/api/analytics/checkout
+Content-Type: application/json
+
+{
+  "filialId": 1,
+  "valorTotalEstimado": 89.70,
+  "itens": [
+    {
+      "sku": "7891000111",
+      "nome": "Batom Líquido Matte Rosa Encanto",
+      "precoUnitario": 19.90,
+      "quantidade": 2
+    },
+    {
+      "sku": "7891000333",
+      "nome": "Sérum Facial Vitamina C 30ml",
+      "precoUnitario": 49.90,
+      "quantidade": 1
+    }
+  ]
+}
+
+###

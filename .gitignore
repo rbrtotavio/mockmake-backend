@@ -1,0 +1,32 @@
+## Build and Binary artifacts
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## IDEs and Editors
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.userprefs
+
+## Sensitive Application Settings & Secrets
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/secrets.json
+
+## OS Generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+## Rider / Resharper
+_ReSharper*/
+*.DotSettings.user
